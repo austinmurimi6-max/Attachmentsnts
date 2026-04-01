@@ -1,0 +1,1 @@
+SmartAgri is a responsive web application that showcases smart agriculture tools and solutions. The site presents IoT-enabled monitoring, data-driven decision support, precision irrigation, crop health visualization, and automation workflows to help farmers and agronomists increase yield, reduce resource use, and make better-informed management decisions.
